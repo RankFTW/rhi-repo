@@ -434,6 +434,13 @@
     "Comments": "Engine.ini"
   },
   {
+    "Name": "Marvel's Midnight Suns",
+    "Status": "Done",
+    "Method": "native",
+    "Upgrades": null,
+    "Comments": "In game HDR toggle only shows if Windows HDR is set to on."
+  },
+  {
     "Name": "MECCHA CHAMELEON",
     "Status": "Done",
     "Method": "ini",
