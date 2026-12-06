@@ -924,6 +924,17 @@
     "notes": null
   },
   {
+    "name": "Dead Rising",
+    "status": "Done",
+    "author": "Ostad",
+    "snapshotUrl": null,
+    "snapshotUrl32": null,
+    "nexusUrl": "https://www.nexusmods.com/deadrising/mods/37",
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
     "name": "Dead Space",
     "status": "Done",
     "author": "Musa",
