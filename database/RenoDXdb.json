@@ -3377,6 +3377,17 @@
     "notes": null
   },
   {
+    "name": "Toy Story 3: Complete Edition",
+    "status": "Done",
+    "author": "Steve161803",
+    "snapshotUrl": "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-toystory3ce.addon64",
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
     "name": "Trackmania",
     "status": "WIP",
     "author": "OopyDoopy (Jon)",
