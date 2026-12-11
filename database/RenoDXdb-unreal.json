@@ -658,6 +658,13 @@
     "Comments": "Engine.ini"
   },
   {
+    "Name": "Terminator Resistance",
+    "Status": "Done",
+    "Method": "upgrade",
+    "Upgrades": "`B8G8R8A8_TYPELESS` `Output Size` `Proxy_Revert_State` `1`",
+    "Comments": null
+  },
+  {
     "Name": "The Alters",
     "Status": "Done",
     "Method": "ini",
