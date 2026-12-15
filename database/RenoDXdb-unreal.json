@@ -679,6 +679,13 @@
     "Comments": null
   },
   {
+    "Name": "The Bridge Curse: Road to Salvation",
+    "Status": "Done",
+    "Method": "ini",
+    "Upgrades": null,
+    "Comments": null
+  },
+  {
     "Name": "The Chant",
     "Status": "Done",
     "Method": "ini",
@@ -728,6 +735,13 @@
     "Comments": null
   },
   {
+    "Name": "The Suicide of Rachel Foster",
+    "Status": "Done",
+    "Method": "ini",
+    "Upgrades": null,
+    "Comments": null
+  },
+  {
     "Name": "The Talos Principle 2",
     "Status": "Done",
     "Method": "native",
@@ -761,6 +775,13 @@
     "Method": "upgrade",
     "Upgrades": "`R10G10B10A2_UNORM` `Output Size`",
     "Comments": "Turn off in game HDR"
+  },
+  {
+    "Name": "Transient",
+    "Status": "Done",
+    "Method": "native",
+    "Upgrades": null,
+    "Comments": null
   },
   {
     "Name": "Until Dawn",
