@@ -704,6 +704,17 @@
     "notes": null
   },
   {
+    "name": "Call of Duty®: WWII",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWW2.addon64",
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
+  },
+  {
     "name": "Call of Juarez (dx10)",
     "status": "Done",
     "author": "MaxG3D",
@@ -1050,6 +1061,17 @@
     "author": "OopyDoopy (Jon)",
     "snapshotUrl": "https://oopydoopy.github.io/renodx/renodx-dishonored.addon64",
     "snapshotUrl32": "https://oopydoopy.github.io/renodx/renodx-dishonored.addon32",
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
+    "name": "Doom 3 (Dhewm3)",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": null,
+    "snapshotUrl32": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-doom3.addon32",
     "nexusUrl": null,
     "discordUrl": null,
     "discussionUrl": null,
@@ -1419,6 +1441,17 @@
     "notes": "Arguably not an HDR fix. Vanilla HDR is competent and received a separate grade from SDR."
   },
   {
+    "name": "Gears 5",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gears5.addon64",
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
     "name": "Gears of War 4",
     "status": "Done",
     "author": "Lego Liam Neeson",
@@ -1426,6 +1459,39 @@
     "snapshotUrl32": null,
     "nexusUrl": "https://www.nexusmods.com/gearsofwar4/mods/1",
     "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
+    "name": "Gears of War: Redux",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearsofwarredux.addon64",
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
+    "name": "Gears of War: Reloaded",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": null,
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": "https://discord.com/invite/renodx",
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
+    "name": "Gears Tactics",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": null,
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": "https://discord.com/invite/renodx",
     "discussionUrl": null,
     "notes": null
   },
