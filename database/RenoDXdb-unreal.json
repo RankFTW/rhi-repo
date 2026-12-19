@@ -126,6 +126,13 @@
     "Comments": null
   },
   {
+    "Name": "Conarium",
+    "Status": "Done",
+    "Method": "ini",
+    "Upgrades": null,
+    "Comments": null
+  },
+  {
     "Name": "Crab Champions",
     "Status": "Done",
     "Method": "ini",
