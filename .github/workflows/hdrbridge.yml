@@ -71,7 +71,8 @@ jobs:
         if: steps.tag.outputs.skip == 'false'
         working-directory: src
         run: |
-          cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+          # No -G: CMake picks the runner's newest Visual Studio (the image moves between versions)
+          cmake -S . -B build -A x64
           cmake --build build --config Release
           ls -l build/Release/hdrbridge.addon64
 
