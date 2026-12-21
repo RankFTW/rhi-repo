@@ -1,0 +1,93 @@
+# Builds HDR Bridge (https://github.com/danyalziakhan/hdrbridge, MIT) from source whenever the
+# author tags a new version, and publishes it as release "hdrbridge-<tag>" for RHI to download.
+# The upstream repo publishes no binaries on GitHub (only on Nexus), so RHI ships this build.
+name: HDR Bridge build
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Upstream tag to build (empty = newest)'
+        required: false
+        default: ''
+      force:
+        description: 'Rebuild even if the release exists'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+      UPSTREAM: https://github.com/danyalziakhan/hdrbridge.git
+    steps:
+      - name: Find the tag to build
+        id: tag
+        run: |
+          TAG="${{ github.event.inputs.tag }}"
+          if [ -z "$TAG" ]; then
+            TAG=$(git ls-remote --tags --refs "$UPSTREAM" | sed 's#.*refs/tags/##' | grep -E '^v[0-9]' | sort -V | tail -n1)
+          fi
+          if [ -z "$TAG" ]; then echo "No upstream tag found"; exit 1; fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          if gh release view "hdrbridge-$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 && [ "${{ github.event.inputs.force }}" != "true" ]; then
+            echo "hdrbridge-$TAG already released; nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Building $TAG"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Fetch source and dependencies
+        if: steps.tag.outputs.skip == 'false'
+        run: |
+          TAG="${{ steps.tag.outputs.tag }}"
+          git clone --depth 1 --branch "$TAG" "$UPSTREAM" src
+          cd src
+          # ReShade version as given in the README's build steps (falls back to 6.8.0, what v0.4 used).
+          RS=$(grep -oE -- '--branch v[0-9.]+ https://github.com/crosire/reshade' README.md | head -n1 | awk '{print $2}')
+          RS=${RS:-v6.8.0}
+          echo "ReShade $RS"
+          git clone --depth 1 --branch "$RS" https://github.com/crosire/reshade.git deps/reshade
+          git clone --depth 1 https://github.com/TsudaKageyu/minhook.git deps/minhook
+          IMGUI=$(git -C deps/reshade ls-tree HEAD deps/imgui | awk '{print $3}')
+          echo "ImGui $IMGUI"
+          git clone https://github.com/ocornut/imgui.git deps/imgui
+          git -C deps/imgui checkout "$IMGUI"
+          echo "RS=$RS" >> "$GITHUB_ENV"
+          echo "IMGUI=$IMGUI" >> "$GITHUB_ENV"
+          echo "SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Build
+        if: steps.tag.outputs.skip == 'false'
+        working-directory: src
+        run: |
+          cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+          cmake --build build --config Release
+          ls -l build/Release/hdrbridge.addon64
+
+      - name: Publish release
+        if: steps.tag.outputs.skip == 'false'
+        run: |
+          TAG="${{ steps.tag.outputs.tag }}"
+          VER="${TAG#v}"
+          mkdir out
+          cp src/build/Release/hdrbridge.addon64 out/
+          cp src/LICENSE out/LICENSE.txt
+          cat > notes.md <<EOF
+          HDR Bridge $VER by Danyal Zia Khan, built from source for RHI.
+
+          Source: https://github.com/danyalziakhan/hdrbridge (tag $TAG, commit $SHA)
+          Built against ReShade ${RS#v}, MinHook and Dear ImGui ${IMGUI:0:8}. MIT licence: see LICENSE.txt.
+          EOF
+          gh release delete "hdrbridge-$TAG" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "hdrbridge-$TAG" -R "$GITHUB_REPOSITORY" --title "HDR Bridge $VER" --notes-file notes.md --latest=false out/hdrbridge.addon64 out/LICENSE.txt
