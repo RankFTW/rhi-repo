@@ -539,6 +539,13 @@
     "Comments": null
   },
   {
+    "Name": "Pinball FX (2023)",
+    "Status": "Done",
+    "Method": "native",
+    "Upgrades": null,
+    "Comments": "Turn in game HDR on"
+  },
+  {
     "Name": "Quarantine Zone: The Last Check",
     "Status": "Done",
     "Method": "ini",
