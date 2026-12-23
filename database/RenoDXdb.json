@@ -1078,6 +1078,28 @@
     "notes": null
   },
   {
+    "name": "DOOM Eternal",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": "Enable In-game HDR"
+  },
+  {
+    "name": "DOOM Eternal Sandbox",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": "Enable In-game HDR"
+  },
+  {
     "name": "DOOM: The Dark Ages",
     "status": "WIP",
     "author": "Musa",
