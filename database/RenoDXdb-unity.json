@@ -1586,7 +1586,7 @@
   {
     "Name": "Minishoot Adventures",
     "Status": "Done",
-    "Upgrades": "`Scaling_Offset` `1`",
+    "Upgrades": "`Scaling_Offset` `1` `Tonemap_Offset` `1`",
     "Comments": null
   },
   {
