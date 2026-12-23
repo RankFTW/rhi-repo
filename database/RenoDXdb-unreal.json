@@ -546,6 +546,13 @@
     "Comments": "Turn in game HDR on"
   },
   {
+    "Name": "Pinball FX Midnight",
+    "Status": "Done",
+    "Method": "native",
+    "Upgrades": null,
+    "Comments": "In game HDR must be on"
+  },
+  {
     "Name": "Quarantine Zone: The Last Check",
     "Status": "Done",
     "Method": "ini",
