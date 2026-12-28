@@ -49,6 +49,13 @@
     "Comments": "Needs Testing"
   },
   {
+    "Name": "Atomic Heart",
+    "Status": "Done",
+    "Method": "upgrade",
+    "Upgrades": "`B8G8R8A8_TYPELESS` `Output Size` `R10G10B10A2_UNORM` `Output Size`",
+    "Comments": null
+  },
+  {
     "Name": "Avowed",
     "Status": "Done",
     "Method": "native",
