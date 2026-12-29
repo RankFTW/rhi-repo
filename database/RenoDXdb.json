@@ -1089,6 +1089,17 @@
     "notes": null
   },
   {
+    "name": "DOOM",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom2016.addon64",
+    "snapshotUrl32": null,
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
     "name": "Doom 3",
     "status": "Done",
     "author": "Lego Liam Neeson",
@@ -1114,7 +1125,7 @@
     "name": "DOOM Eternal",
     "status": "Done",
     "author": "Lego Liam Neeson",
-    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom-eternal.addon64",
     "snapshotUrl32": null,
     "nexusUrl": null,
     "discordUrl": null,
@@ -1125,7 +1136,7 @@
     "name": "DOOM Eternal Sandbox",
     "status": "Done",
     "author": "Lego Liam Neeson",
-    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom-eternal.addon64",
     "snapshotUrl32": null,
     "nexusUrl": null,
     "discordUrl": null,
@@ -1134,9 +1145,9 @@
   },
   {
     "name": "DOOM: The Dark Ages",
-    "status": "WIP",
-    "author": "Musa",
-    "snapshotUrl": "https://clshortfuse.github.io/renodx/renodx-doom-tda.addon64",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom-tda.addon64",
     "snapshotUrl32": null,
     "nexusUrl": null,
     "discordUrl": null,
