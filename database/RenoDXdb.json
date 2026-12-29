@@ -638,6 +638,17 @@
     "notes": null
   },
   {
+    "name": "Call of Duty® 4: Modern Warfare® (2007)",
+    "status": "Done",
+    "author": "Lego Liam Neeson",
+    "snapshotUrl": null,
+    "snapshotUrl32": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-COD4.addon32",
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": null
+  },
+  {
     "name": "Call of Duty®: Black Ops",
     "status": "Done",
     "author": "Lego Liam Neeson",
@@ -1554,7 +1565,7 @@
     "name": "Ghost of Tsushima DIRECTOR'S CUT",
     "status": "Done",
     "author": "Hartapfel",
-    "snapshotUrl": "https://hartapfel.github.io/renodx/renodx-gotsushima.addon64",
+    "snapshotUrl": "https://github.com/hartapfel/renodx/releases/download/gotsushima-snapshot/renodx-gotsushima.addon64",
     "snapshotUrl32": null,
     "nexusUrl": "https://www.nexusmods.com/ghostoftsushima/mods/886",
     "discordUrl": null,
@@ -3633,9 +3644,9 @@
     "name": "UNCHARTED™: Legacy of Thieves Collection",
     "status": "Done",
     "author": "Musa",
-    "snapshotUrl": "https://github.com/mqhaji/renodx/releases/download/snapshot/renodx-unchartedlotc.addon64",
+    "snapshotUrl": "https://github.com/OopyDoopy/renodx/releases/download/snapshot/renodx-unchartedlotc.addon64",
     "snapshotUrl32": null,
-    "nexusUrl": "https://www.nexusmods.com/unchartedlegacyofthievescollection/mods/107",
+    "nexusUrl": null,
     "discordUrl": null,
     "discussionUrl": null,
     "notes": null
