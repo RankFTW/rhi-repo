@@ -1100,17 +1100,6 @@
     "notes": null
   },
   {
-    "name": "Doom 3",
-    "status": "Done",
-    "author": "Lego Liam Neeson",
-    "snapshotUrl": null,
-    "snapshotUrl32": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom3.addon32",
-    "nexusUrl": null,
-    "discordUrl": null,
-    "discussionUrl": null,
-    "notes": null
-  },
-  {
     "name": "Doom 3 (Dhewm3)",
     "status": "Done",
     "author": "Lego Liam Neeson",
@@ -1119,7 +1108,7 @@
     "nexusUrl": null,
     "discordUrl": null,
     "discussionUrl": null,
-    "notes": null
+    "notes": "Only needed if you are NOT playing Lego Liam Neeson's Fork"
   },
   {
     "name": "DOOM Eternal",
