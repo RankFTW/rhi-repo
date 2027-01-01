@@ -1650,6 +1650,17 @@
     "notes": null
   },
   {
+    "name": "Gothic II: Gold Classic",
+    "status": "Done",
+    "author": "RankFTW",
+    "snapshotUrl": null,
+    "snapshotUrl32": "https://github.com/RankFTW/rhi-repo/releases/download/renodx-gothic2/renodx-gothic2.addon32",
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": "Requires the GD3D11 (DirectX 11 Renderer) mod for Gothic II. RenoDX will not work with the stock DirectX 7 renderer."
+  },
+  {
     "name": "Granblue Fantasy: Relink",
     "status": "Done",
     "author": "Akuru",
@@ -3221,6 +3232,17 @@
     "discordUrl": null,
     "discussionUrl": null,
     "notes": null
+  },
+  {
+    "name": "The Chronicles of Myrtana: Archolos",
+    "status": "Done",
+    "author": "RankFTW",
+    "snapshotUrl": null,
+    "snapshotUrl32": "https://github.com/RankFTW/rhi-repo/releases/download/renodx-gothic2/renodx-gothic2.addon32",
+    "nexusUrl": null,
+    "discordUrl": null,
+    "discussionUrl": null,
+    "notes": "Requires the GD3D11 (DirectX 11 Renderer) mod for Gothic II. RenoDX will not work with the stock DirectX 7 renderer."
   },
   {
     "name": "The Elder Scrolls IV: Oblivion Remastered",
